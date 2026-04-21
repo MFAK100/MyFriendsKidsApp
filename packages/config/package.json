@@ -1,0 +1,16 @@
+{
+  "name": "@myfriendskids/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tailwind/web": "./tailwind/web.ts",
+    "./eslint/base": "./eslint/base.cjs",
+    "./typescript/base": "./typescript/base.json",
+    "./typescript/next": "./typescript/next.json",
+    "./typescript/expo": "./typescript/expo.json"
+  },
+  "dependencies": {
+    "tailwindcss": "^3.4.16"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "cli": {
+    "version": ">= 12.0.0"
+  },
+  "build": {
+    "preview-parent": {
+      "developmentClient": false,
+      "distribution": "internal"
+    },
+    "preview-teacher": {
+      "developmentClient": false,
+      "distribution": "internal"
+    },
+    "production-parent": {
+      "autoIncrement": true
+    },
+    "production-teacher": {
+      "autoIncrement": true
+    }
+  }
+}
+
