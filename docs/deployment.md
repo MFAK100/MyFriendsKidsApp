@@ -41,7 +41,8 @@ Onerilen platform: `Expo EAS`
 ### Gerekli bilgiler
 
 - Expo hesabi
-- `EXPO_PUBLIC_EAS_PROJECT_ID`
+- `EXPO_PUBLIC_PARENT_EAS_PROJECT_ID`
+- `EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID`
 - Android package / iOS bundle id netlestirilmis olmali
 
 ### Parent app
@@ -66,7 +67,8 @@ Hem parent hem teacher build ortaminda:
 EXPO_PUBLIC_SUPABASE_URL=
 EXPO_PUBLIC_SUPABASE_ANON_KEY=
 EXPO_PUBLIC_PROJECT_SLUG=my-friends-kids
-EXPO_PUBLIC_EAS_PROJECT_ID=
+EXPO_PUBLIC_PARENT_EAS_PROJECT_ID=
+EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID=
 ```
 
 ## 3. Push notification notu
@@ -74,7 +76,8 @@ EXPO_PUBLIC_EAS_PROJECT_ID=
 Gercek push bildirimi icin:
 - fiziksel cihaz
 - Expo izinleri
-- `EXPO_PUBLIC_EAS_PROJECT_ID`
+- `EXPO_PUBLIC_PARENT_EAS_PROJECT_ID`
+- `EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID`
 
 gereklidir.
 
@@ -107,4 +110,3 @@ pnpm build
 4. Expo EAS teacher preview build
 5. Fiziksel cihaz push testi
 6. Demo seed temizligi veya production veri gecisi
-

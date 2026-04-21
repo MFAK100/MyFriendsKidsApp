@@ -19,7 +19,9 @@ const config: ExpoConfig = {
   },
   extra: {
     eas: {
-      projectId: process.env.EXPO_PUBLIC_EAS_PROJECT_ID
+      projectId:
+        process.env.EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID ??
+        process.env.EXPO_PUBLIC_EAS_PROJECT_ID
     }
   }
 };

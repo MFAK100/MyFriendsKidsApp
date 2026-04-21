@@ -15,7 +15,7 @@ const filesToCheck = [
       "EXPO_PUBLIC_SUPABASE_ANON_KEY",
       "EXPO_PUBLIC_PROJECT_SLUG"
     ],
-    optional: ["EXPO_PUBLIC_EAS_PROJECT_ID"]
+    optional: ["EXPO_PUBLIC_PARENT_EAS_PROJECT_ID", "EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID"]
   },
   {
     label: "Admin web .env.local",
@@ -35,7 +35,7 @@ const filesToCheck = [
       "EXPO_PUBLIC_SUPABASE_ANON_KEY",
       "EXPO_PUBLIC_PROJECT_SLUG"
     ],
-    optional: ["EXPO_PUBLIC_EAS_PROJECT_ID"]
+    optional: ["EXPO_PUBLIC_PARENT_EAS_PROJECT_ID"]
   },
   {
     label: "Teacher mobile .env.local",
@@ -45,7 +45,7 @@ const filesToCheck = [
       "EXPO_PUBLIC_SUPABASE_ANON_KEY",
       "EXPO_PUBLIC_PROJECT_SLUG"
     ],
-    optional: ["EXPO_PUBLIC_EAS_PROJECT_ID"]
+    optional: ["EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID"]
   }
 ];
 
@@ -100,4 +100,3 @@ if (hasErrors) {
 }
 
 console.log("Ortam kontrolu tamam.");
-

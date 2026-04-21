@@ -46,7 +46,7 @@ Bu erisim modeli sadece UI tarafinda degil, veritabaninda `RLS` ile de korunur.
 
 - Veli ve ogretmen cihazlari Expo push tokenlarini `device_tokens` tablosuna kaydeder
 - Admin yeni duyuru veya etkinlik olustururken ilgili hedef kitleye Expo push gonderebilir
-- Gercek push gonderimi icin fiziksel cihaz ve `EXPO_PUBLIC_EAS_PROJECT_ID` gerekir
+- Gercek push gonderimi icin fiziksel cihaz ve uygulama bazli `EXPO_PUBLIC_PARENT_EAS_PROJECT_ID` / `EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID` gerekir
 
 ## CRUD yapisi
 
@@ -64,4 +64,3 @@ akislari vardir.
 - push gonderim sonuclarinin admin log ekranina tasinmasi
 - production deploy otomasyonu
 - daha guclu audit ve activity log yapisi
-

@@ -105,12 +105,13 @@ SUPABASE_SERVICE_ROLE_KEY=
 EXPO_PUBLIC_SUPABASE_URL=
 EXPO_PUBLIC_SUPABASE_ANON_KEY=
 EXPO_PUBLIC_PROJECT_SLUG=my-friends-kids
-EXPO_PUBLIC_EAS_PROJECT_ID=
+EXPO_PUBLIC_PARENT_EAS_PROJECT_ID=
+EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID=
 ```
 
 Notlar:
 - `SUPABASE_SERVICE_ROLE_KEY` sadece server-side kullanilir.
-- `EXPO_PUBLIC_EAS_PROJECT_ID`, gercek Expo push bildirimi icin gereklidir.
+- `EXPO_PUBLIC_PARENT_EAS_PROJECT_ID` ve `EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID`, gercek Expo push bildirimi icin gereklidir.
 - Web uygulamasi `apps/admin-web/.env.local` icinde de ayni Supabase degerlerini gormelidir.
 
 ## Kurulum
@@ -256,7 +257,8 @@ RLS kurallari Supabase tarafinda uygulanir.
 - Gercek push testi icin:
   - fiziksel cihaz
   - Expo izinleri
-  - `EXPO_PUBLIC_EAS_PROJECT_ID`
+  - `EXPO_PUBLIC_PARENT_EAS_PROJECT_ID`
+  - `EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID`
   gerekir.
 
 ## Bilinen MVP sinirlari

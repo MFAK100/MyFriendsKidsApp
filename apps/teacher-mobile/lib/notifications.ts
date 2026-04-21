@@ -41,6 +41,7 @@ export async function registerForPushNotificationsAsync(): Promise<PushRegistrat
   }
 
   const projectId =
+    process.env.EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID ??
     process.env.EXPO_PUBLIC_EAS_PROJECT_ID ??
     Constants.expoConfig?.extra?.eas?.projectId ??
     Constants.easConfig?.projectId;

@@ -15,7 +15,8 @@ Bu dokuman, MyFriendsKids projesini test surumunden gercek kullanim asamasina ta
 - `apps/admin-web/.env.local` guncel
 - `apps/parent-mobile/.env.local` guncel
 - `apps/teacher-mobile/.env.local` guncel
-- `EXPO_PUBLIC_EAS_PROJECT_ID` girildi
+- `EXPO_PUBLIC_PARENT_EAS_PROJECT_ID` girildi
+- `EXPO_PUBLIC_TEACHER_EAS_PROJECT_ID` girildi
 
 ## 3. Kimlik ve erisim
 
@@ -66,4 +67,3 @@ pnpm build
 - Mobil icin EAS build planlandi
 - Test kullanicilari ve seed verisi gerekiyorsa temizlendi
 - README ve teslim notlari guncellendi
-
